@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=7">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="images (2).jpeg" type="image/x-icon">
+  <title>FitZone Gym</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FitZone Gym</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#classes">Classes</a>
+      <a href="#trainers">Trainers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div>
+      <h2>Transform Your Body, Transform Your Life</h2>
+      <p>Join FitZone Gym today and start your fitness journey!</p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-title">About Us</h2>
+    <p>At FitZone Gym, we believe in empowering people to reach their full potential. With state-of-the-art equipment, expert trainers, and a motivating atmosphere, we help you stay fit and healthy every day.</p>
+  </section>
+
+  <section id="classes" class="classes">
+    <h2 class="section-title">Our Classes</h2>
+    <div class="classes-container">
+      <div class="class-card">
+        <h3>Yoga</h3>
+        <p>Improve flexibility, reduce stress, and find balance through guided yoga sessions.</p>
+      </div>
+      <div class="class-card">
+        <h3>HIIT</h3>
+        <p>High-Intensity Interval Training to burn fat and build endurance fast.</p>
+      </div>
+      <div class="class-card">
+        <h3>Strength Training</h3>
+        <p>Build muscle and boost confidence with expert-led strength programs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="trainers" class="trainers">
+    <h2 class="section-title">Meet Our Trainers</h2>
+    <div class="trainers-container">
+      <div class="trainer-card">
+        <img src="abcd.jpeg"  alt="Trainer 1" />
+        <h3>chris bumstead</h3>
+        <p>Certified Personal Trainer with 8 years of experience in strength & conditioning.</p>
+      </div>
+      <div class="trainer-card">
+        <img src="./images (1).jpeg" alt="Trainer 2" />
+        <h3>Roni Coleman</h3>
+        <p>Yoga & Pilates expert helping you achieve physical and mental balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <form onsubmit="handleSubmit(event)">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 FitZone Gym. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      alert("Thank you for contacting FitZone Gym! We'll get back to you soon.");
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
